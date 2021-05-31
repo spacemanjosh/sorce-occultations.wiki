@@ -1,7 +1,9 @@
 # REU 2021 project: Atmospheric Scale-Height via Solar Occultations measured by SORCE
 
-[The Science](https://github.com/spacemanjosh/sorce-occultations/wiki/The-Science)
-[The Team](https://github.com/spacemanjosh/sorce-occultations/wiki/The-Team)
+[The Science](https://github.com/spacemanjosh/sorce-occultations/wiki/The-Science)  
+[The Team](https://github.com/spacemanjosh/sorce-occultations/wiki/The-Team)  
+[Software Setup](https://github.com/spacemanjosh/sorce-occultations/wiki/Software-Setup)  
+
 
 
 
