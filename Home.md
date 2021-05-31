@@ -3,6 +3,7 @@
 [The Science](https://github.com/spacemanjosh/sorce-occultations/wiki/The-Science)  
 [The Team](https://github.com/spacemanjosh/sorce-occultations/wiki/The-Team)  
 [Software Setup](https://github.com/spacemanjosh/sorce-occultations/wiki/Software-Setup)  
+[Work Schedule](https://github.com/spacemanjosh/sorce-occultations/wiki/Work-Schedule)
 
 
 
