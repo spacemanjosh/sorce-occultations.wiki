@@ -7,9 +7,8 @@
 
 Python Documentation:  
 [https://unidata.github.io/netcdf4-python/](https://unidata.github.io/netcdf4-python/)  
-[https://matplotlib.org/](https://matplotlib.org/)
-
-
+[https://matplotlib.org/](https://matplotlib.org/)  
+[https://numpy.org/doc/1.20/](https://numpy.org/doc/1.20/)
 
 
 
