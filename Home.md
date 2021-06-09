@@ -6,7 +6,8 @@
 [Work Schedule](https://github.com/spacemanjosh/sorce-occultations/wiki/Work-Schedule)
 
 Python Documentation:  
-[https://unidata.github.io/netcdf4-python/](https://unidata.github.io/netcdf4-python/)
+[https://unidata.github.io/netcdf4-python/](https://unidata.github.io/netcdf4-python/)  
+[https://matplotlib.org/](https://matplotlib.org/)
 
 
 
