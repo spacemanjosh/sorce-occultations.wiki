@@ -10,7 +10,7 @@ Other IDEs are also fine, such as Eclipse, but Pycharm is a decent one.
 On windows you’ll want to use the “Anaconda Prompt” executable.  On Linux/Mac, just use a standard Terminal.  
 `conda create -n sorce_occ python=3.8 anaconda`  
 `conda activate sorce_occ`  
-`conda install netcdf4 `  
+`conda install -c conda-forge netCDF4 `  
 
 ### Github:
 Create a github account, if you don’t already have one.
